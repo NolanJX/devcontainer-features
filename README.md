@@ -4,6 +4,16 @@ A collection of Dev Container Features.
 
 ## Contents
 
+### `agy`
+
+Installs the Antigravity CLI via the official standalone installer.
+
+**Test:**
+
+```shell
+devcontainer features test -f agy --base-image mcr.microsoft.com/devcontainers/base:2.1.13-trixie
+```
+
 ### `claude-code`
 
 Installs the Claude Code CLI via the official standalone installer.
